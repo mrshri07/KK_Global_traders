@@ -1,0 +1,129 @@
+[
+ {
+  "name": "Organic Turmeric Powder",
+  "category": "spices",
+  "images": [
+   "images/p-turmeric.webp"
+  ],
+  "shortDesc": "Export-grade turmeric supplied as dried whole fingers or ground powder, with steam sterilization available.",
+  "moq": "1 × 20ft container",
+  "specs": [
+   {
+    "k": "Curcumin Content",
+    "v": "2.5%–5%+"
+   }
+  ],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ },
+ {
+  "name": "Green Cardamom",
+  "category": "spices",
+  "images": [
+   "images/p-cardamom.webp"
+  ],
+  "shortDesc": "Bold 8mm+ green cardamom with medium and mixed grades also available.",
+  "moq": "3 tons",
+  "specs": [
+   {
+    "k": "Size Grade",
+    "v": "Bold 8mm+ (also Medium / Mixed available)"
+   }
+  ],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ },
+ {
+  "name": "Black Gram",
+  "category": "pulses",
+  "images": [
+   "images/p-blackgram.webp"
+  ],
+  "shortDesc": "Whole black gram for bulk and export orders.",
+  "moq": "On request",
+  "specs": [],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ },
+ {
+  "name": "Red Gram",
+  "category": "pulses",
+  "images": [
+   "images/p-redgram.webp"
+  ],
+  "shortDesc": "Pigeon pea pulses for bulk and export orders.",
+  "moq": "On request",
+  "specs": [],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ },
+ {
+  "name": "Ragi (Finger Millet)",
+  "category": "millets",
+  "images": [
+   "images/p-ragi.webp"
+  ],
+  "shortDesc": "Whole grain finger millet for bulk and export orders.",
+  "moq": "On request",
+  "specs": [],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ },
+ {
+  "name": "Jowar (Sorghum)",
+  "category": "millets",
+  "images": [
+   "images/p-jowar.webp"
+  ],
+  "shortDesc": "Whole sorghum grain for bulk and export orders.",
+  "moq": "On request",
+  "specs": [],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ },
+ {
+  "name": "Organic Moringa Powder",
+  "category": "superfoods",
+  "images": [
+   "images/p-moringa.webp"
+  ],
+  "shortDesc": "Shade-dried organic moringa leaf powder, with bulk drum packaging available on request.",
+  "moq": "10 tons",
+  "specs": [
+   {
+    "k": "Processing",
+    "v": "Shade-dried leaf, organic"
+   }
+  ],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ },
+ {
+  "name": "Stevia Powder",
+  "category": "superfoods",
+  "images": [
+   "images/p-stevia.webp"
+  ],
+  "shortDesc": "Natural stevia sweetener powder for bulk and export orders.",
+  "moq": "On request",
+  "specs": [],
+  "fullDesc": "",
+  "grade": "",
+  "availability": "On Request",
+  "origin": "India"
+ }
+]
